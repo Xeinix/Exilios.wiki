@@ -1,7 +1,7 @@
 <html>
- <head>
-  <title>website title</title>
- </head>
+<style>
+
+</style>
  <body>
   content of website ...
  </body>
